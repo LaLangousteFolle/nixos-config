@@ -1,0 +1,57 @@
+{ pkgs, ... }:
+with pkgs; [
+  wget 
+  peazip
+  cloudflared
+  taskwarrior3
+  inotify-tools
+  file
+  xorg.xrdb
+  git
+  killall
+  btop
+  matugen
+  neovim 
+  fzf
+  direnv
+  python311
+  ffmpeg
+  python314
+  (wrapFirefox (pkgs.firefox-unwrapped.override { pipewireSupport = true; }) {})
+  kitty
+  libreoffice-qt
+  hunspell
+  hunspellDicts.ru_RU
+  hunspellDicts.en_US
+  obsidian
+  p7zip
+  papers
+  fastfetch
+  jetbrains.idea-community
+  quickshell
+  gnome-shell-extensions
+  grim
+  playerctl
+  satty
+  yq-go
+  xdg-desktop-portal-gtk
+  eww
+  swappy
+  slurp
+  mpvpaper
+  gh
+  gnome-tweaks
+  bitwarden-desktop
+  bitwarden-cli
+  pkgsCross.mingwW64.stdenv.cc
+  bitwarden-menu
+  lazygit
+  wmctrl
+  bottles
+  qbittorrent
+  power-profiles-daemon
+  jdk8
+  steam-run
+  vesktop
+]
+
